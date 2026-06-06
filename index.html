@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daifugo — a Visual Guide</title>
+  <meta name="description" content="Learn Daifugo (Big Millionaire) in five minutes — a visual, scroll-driven guide for total beginners." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Daifugo — a Visual Guide" />
+  <meta property="og:description" content="Big Millionaire — learn it in five minutes." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: display serif + clean sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- scroll progress -->
+  <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+  <!-- section dot nav -->
+  <nav class="sectionnav" aria-label="Section navigation"></nav>
+
+  <!-- everything is rendered into #app from js/content.js -->
+  <main id="app"></main>
+
+  <script src="js/cards.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

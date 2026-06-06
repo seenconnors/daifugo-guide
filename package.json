@@ -1,0 +1,11 @@
+{
+  "name": "daifugo-visual-guide",
+  "version": "1.0.0",
+  "description": "A static, scroll-driven visual guide that teaches the card game Daifugo.",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve . -l 5173",
+    "build": "node build.js",
+    "preview": "npx --yes serve dist -l 5173"
+  }
+}
